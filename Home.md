@@ -2,4 +2,6 @@
 
 * set timeline range on shot change
 * shortcuts for jumping to next/previous shot
-* Allow undo for when dragging keyframes with strips
+* Keyframe dragging:
+** allow undo
+** deselect strip handles before dragging
